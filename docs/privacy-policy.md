@@ -49,7 +49,7 @@ If we update this policy, the revised version will be posted here with an update
 
 ## Contact
 
-If you have questions about this privacy policy, contact us at: **saurusoft@gmail.com**
+If you have questions about this privacy policy, contact us at: **alockbox@gmail.com**
 
 ---
 
