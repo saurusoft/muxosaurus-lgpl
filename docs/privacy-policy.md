@@ -31,7 +31,7 @@ To find the title, description, artwork and subtitles for a video, Muxosaurus as
 
 ### What is sent
 
-- **TheTVDB** (Movies and TV Shows): your TheTVDB API key and, if you entered one, your subscriber PIN, to sign in. Then the title worked out from the file's name (or the text you typed in a search), the year for a Movie, the season number for a TV Show, the language you chose for metadata, and the ID of a Movie or show TheTVDB returned earlier. If you turn on "Search by folder name if filename lookup fails" (off by default), the folder's name may be sent as the title. If you paste a link or an ID into the editor, that ID is sent.
+- **TheTVDB** (Movies and TV Shows): Muxosaurus's own TheTVDB key, to sign in. If you entered a TheTVDB key of your own in Settings, that key and your subscriber PIN are used instead. Then the title worked out from the file's name (or the text you typed in a search), the year for a Movie, the season number for a TV Show, the language you chose for metadata, and the ID of a Movie or show TheTVDB returned earlier. If you turn on "Search by folder name if filename lookup fails" (off by default), the folder's name may be sent as the title. If you paste a link or an ID into the editor, that ID is sent.
 - **IMVDb** (Music Videos only): the artist and song worked out from the file's name, or the file's name without its extension when the two can't be told apart. Muxosaurus uses its own IMVDb key for this; you do not need one.
 - **OpenSubtitles** (only if you turn on "Search OpenSubtitles for available subtitles" and enter your OpenSubtitles details; it is off by default): your OpenSubtitles API key, user name and password, to sign in. Then the languages you want, the title and year or the Movie or show's ID, and the season and episode numbers. For a Music Video, the file's name without its extension. When you pick a subtitle, its ID is sent and the subtitle file is downloaded.
 
@@ -54,7 +54,7 @@ Each of these services has its own privacy policy:
 
 ## API Keys and Logins
 
-TheTVDB and OpenSubtitles need details that you get from those services yourself: an API key for each, a subscriber PIN for TheTVDB if your key needs one, and a user name and password for OpenSubtitles. They are stored **locally on your Mac** in the app's preferences. Each is sent only to the service it belongs to, and never to Saurusoft. They are left out of a settings file you export.
+Muxosaurus comes with its own TheTVDB key, so you need none. If you prefer, you can enter a TheTVDB key of your own, with its subscriber PIN, in Settings. OpenSubtitles needs details that you get from OpenSubtitles yourself: an API key, a user name and a password. What you enter is stored **locally on your Mac** in the app's preferences. Each is sent only to the service it belongs to, and never to Saurusoft. They are left out of a settings file you export.
 
 ## QueueView
 
@@ -66,7 +66,7 @@ If you choose a shortcut to run when a conversion finishes, Muxosaurus hands tha
 
 ## Logs
 
-Muxosaurus keeps logs of its work on your Mac, in the app's own folder, so that a problem can be diagnosed. They hold file and folder names, what each file contains, the titles looked up, and the conversion's commands and messages. The app removes old logs by itself. Logs never leave your Mac unless you choose to send them to someone.
+Muxosaurus keeps logs of its work on your Mac, in the app's own folder, so that a problem can be diagnosed. They hold file and folder names, what each file contains, the titles looked up, and the conversion's commands and messages. The app removes old logs by itself. Logs never leave your Mac unless you choose to send them to someone. You can save them as one file from the Help menu, together with a summary of your Mac and your settings (never your keys or passwords), to send to someone; that file leaves your Mac only if you send it.
 
 ## File Access
 
